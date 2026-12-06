@@ -1,16 +1,3 @@
-Sat Dec 05 - Africa Night at Sahara Lounge featuring Zoumountchi, Sahara Allstars, Afro Jazz @ Sahara Lounge
-Sat Dec 05 - American Aquarium @ 3TEN Austin City Limits Live
-Sat Dec 05 - Beats Antique @ The Far Out Lounge and Stage
-Sat Dec 05 - Ben Schwartz & Friends @ Austin City Limits Live at The Moody Theater
-Sat Dec 05 - French Teacher / Pseudo Desnudo / Paper Sister / Ragtag @ Chess Club
-Sat Dec 05 - Grandma Mousey, Jenna Ivey, Matthew Johnson @ Aristocrat Lounge
-Sat Dec 05 - Krampusnacht 2026 featuring Dead Music  Capital Band @ Live Oak Brewing Company
-Sat Dec 05 - Ladyfang Single Release Show @ Hotel Vegas
-Sat Dec 05 - Ostry, Honey Son, Lunar Gold, Tim Kile & The Vines of Love, Obsolete Machines @ 13th Floor
-Sat Dec 05 - The Impossibles, Recover, Valley Video, God Wants Blood @ Mohawk
-Sat Dec 05 - The Jazz Room: Marvin Gaye in a Night of Soul @ Antone's
-Sat Dec 05 - The Milk Carton Kids @ Paramount Theater
-Sat Dec 05 - Women Who Submit ATX @ Radio Coffee & Beer
 Sun Dec 06 - Bad Acid, Flounce, The God Catchers @ Mohawk
 Sun Dec 06 - Flamenco India @ Paramount Theater
 Sun Dec 06 - Golden Hour Quartet - Every Sunday! @ Radio Coffee & Beer
@@ -31,9 +18,11 @@ Wed Dec 09 - Beartooth @ Austin City Limits Live at The Moody Theater
 Wed Dec 09 - Cruel Summer Residency featuring Chris Ordonez @ Aristocrat lounge
 Wed Dec 09 - DUSTY ft. Morgan Gold, Burning Low @ Hotel Vegas
 Wed Dec 09 - Trans-Siberian Orchestra @ Moody Center
+Wed Dec 09 - Velvet Goldmine @ Hotel Vegas
 Thu Dec 10 - Amigo the Devil, Nate Bergman @ Mohawk
 Thu Dec 10 - Anthony da Costa / / Grace Rowland @ Radio East
 Thu Dec 10 - Heavy Sugar w/ Pete Carson and the Creek Dont Rise, The Deuce Bennet Band @ The Far Out Lounge and Stage
+Thu Dec 10 - Home Alone @ Hotel Vegas
 Thu Dec 10 - Hotel Vegasâ Annual Canned Food Drive benefiting ATX Free Fridge Project @ Hotel Vegas
 Thu Dec 10 - Jelly's 14th Annual Christmas Jam @ 3TEN Austin City Limits Live
 Thu Dec 10 - Live from Laurel Canyon @ Austin City Limits Live at The Moody Theater
@@ -77,6 +66,7 @@ Sun Dec 13 - Howliday Bash for Caritas! with Brian Wolff & the Howlers / Ruby Di
 Sun Dec 13 - Laboratorio, The Youth Edition @ Paramount Theater
 Sun Dec 13 - Molly Tuttle x Marty Stuart: Guitars on Fire @ Austin City Limits Live at The Moody Theater
 Sun Dec 13 - People in Black, Death Palmz, Rain Boar @ 13th Floor
+Sun Dec 13 - Primos on the Patio âFeliz Navidadâ with ulovei & Primo Jesse + FREE TACOS! @ Hotel Vegas
 Sun Dec 13 - Rabbit Tobacco w/ Dayeater, Al Golden and The 818 @ The Far Out Lounge and Stage
 Sun Dec 13 - The Here and Now @ Paramount Theater
 Sun Dec 13 - The Rock and Roll Playhouse @ 3TEN Austin City Limits Live
@@ -87,6 +77,7 @@ Tue Dec 15 - Milhd December Residency ft. Neer-Do-Well, True Autumn, Wild Heaven
 Tue Dec 15 - Pentatonix @ Moody Center
 Tue Dec 15 - Underoath @ Austin City Limits Live at The Moody Theater
 Wed Dec 16 - Blind Boys of Alabama & Asleep At The Wheel @ Austin City Limits Live at The Moody Theater
+Wed Dec 16 - Control @ Hotel Vegas
 Wed Dec 16 - Dreadneck Wednesdays @ Flamingo Cantina
 Thu Dec 17 - Antisera + Koningsor + Pillager @ Flamingo Cantina
 Thu Dec 17 - Bill Cody / Longriver / St. Rowan @ Radio East
@@ -120,6 +111,7 @@ Mon Dec 21 - Blue Monday w/ Soul Man Sam & Brad Stivers @ Antone's
 Mon Dec 21 - Bluegrass Night with The Bluegrass Outfit @ Radio Coffee & Beer
 Tue Dec 22 - Mariachi Sol de MÃ©xico de Jose Hernandez @ Austin City Limits Live at The Moody Theater
 Wed Dec 23 - Dreadneck Wednesdays @ Flamingo Cantina
+Wed Dec 23 - Shane Meadows Double Feature â Stone Roses: Made of Stone + This is England @ Hotel Vegas
 Sat Dec 26 - Boxing Day Jamaican Fundraiser w/ DJ Bellaz + DJ Fercho @ Flamingo Cantina
 Sat Dec 26 - Toadies @ Austin City Limits Live at The Moody Theater
 Sun Dec 27 - Golden Hour Quartet - Every Sunday! @ Radio Coffee & Beer
@@ -131,6 +123,7 @@ Tue Dec 29 - Benny Turner âMy Brotherâs Bluesâ Album Release & Fr
 Tue Dec 29 - Matinee: Garrett T. Capps and the Magical Family Band, Any Kind @ Hotel Vegas
 Tue Dec 29 - Milhd December Residency ft. New Dawn, Total Upset, Dose Rose @ Hotel Vegas
 Tue Dec 29 - The Temptations @ Austin City Limits Live at The Moody Theater
+Wed Dec 30 - 24 Hour Party People @ Hotel Vegas
 Wed Dec 30 - Bob Schneider @ Antone's
 Wed Dec 30 - Dreadneck Wednesdays @ Flamingo Cantina
 Wed Dec 30 - Texas Is the Reason, Dead Butterflies, Nihilistic Easyrider @ Mohawk
@@ -159,8 +152,8 @@ Sat Jan 09 - Jackie Vensonâs 5th Annual January Residency w/ Big Bill @ Ant
 Sun Jan 10 - Golden Hour Quartet - Every Sunday! @ Radio Coffee & Beer
 Mon Jan 11 - Bluegrass Night with The Bluegrass Outfit @ Radio Coffee & Beer
 Fri Jan 15 - Molecular Steve @ 3TEN Austin City Limits Live
+Fri Jan 15 - The Jazz Room: A Frank Sinatra & Louis Armstrong Tribute @ Antone's
 Sat Jan 16 - Bobby Bare Jr. @ The Far Out Lounge and Stage
-Sat Jan 16 - Jackie Vensonâs 5th Annual January Residency w/ DaFunkQueen @ Antone's
 Sat Jan 16 - The English Channels @ 3TEN Austin City Limits Live
 Sun Jan 17 - Golden Hour Quartet - Every Sunday! @ Radio Coffee & Beer
 Mon Jan 18 - Bluegrass Night with The Bluegrass Outfit @ Radio Coffee & Beer
@@ -287,5 +280,11 @@ Fri Mar 05 - Blackberry Smoke @ Austin City Limits Live at The Moody Theater
 Fri Mar 05 - Dame Atlas @ The Far Out Lounge and Stage
 Fri Mar 05 - Paco Versailles @ Antone's
 Fri Mar 05 - Radio / East Presents CAPYAC: Bug Prom 3000 @ Radio East
+Sat Mar 06 - Games We Play â âI Wish I Never Quitâ US Tour w/ Bears in Trees @ Antone's
+Sat Mar 06 - Houndmouth @ Austin City Limits Live at The Moody Theater
+Sat Mar 06 - Learn to Swim, Imperfect Circle, & Primish @ Radio East
+Sat Mar 06 - Mamma Mania! Tribute to ABBA @ Paramount Theater
+Sat Mar 06 - Radio Free Alice @ 3TEN Austin City Limits Live
+Sat Mar 06 - The Strike @ Scoot Inn
 Sat Oct 16 - FREE SHOW FRIDAY! featuring Mypilotis, Commercial Breaks, Two Legged Dog, Tokyo Vinly, Slept All Day @ Fortune Teller
 Sat Oct 30 - Blood Nasty Sideshow (FREE SHOW!) featuring Megafuana, Dayeater, Naga Bruja + Tattoo Pop up & Night Market @ Fortune Teller
